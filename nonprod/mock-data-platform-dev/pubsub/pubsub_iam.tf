@@ -8,3 +8,12 @@ module "mc-dp-ops-exampletopic-dev-iam" {
     ]
   }
 }
+
+resource "google_pubsub_topic_iam_member" "pubsub_editor_mc_dp_ops_exampletopic_dev" {
+  project  = "mock-data-platform-dev"
+  role     = "roles/pubsub.editor"
+  topic    = "mc-dp-ops-exampletopic-dev"
+  for_each = toset(["user:abc.xyz@company.com"])
+  member   = each.value
+}
+

@@ -627,19 +627,10 @@ resource "google_project_iam_member" "sa-dp-de-dataplex-serviceagent-dev" {
 }
 
 resource "google_project_iam_member" "sa-dp-de-bq-data-editor-dev" {
-  for_each = toset([
-    "serviceAccount:svc-030@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-033@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-077@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-006@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-055@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-059@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-082@mock-platform.iam.gserviceaccount.com",
-    "group:group-003@example-client.com"
-  ])
-  project = var.project
-  role    = "roles/bigquery.dataEditor"
-  member  = each.key
+  for_each = toset(["serviceAccount:svc-030@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-033@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-077@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-006@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-055@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-059@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-082@mock-platform.iam.gserviceaccount.com", "group:group-003@example-client.com", "user:abc.xyz@company.com"])
+  project  = var.project
+  role     = "roles/bigquery.dataEditor"
+  member   = each.key
 }
 
 resource "google_project_iam_member" "sa-dp-de-datastore-user-dev" {
