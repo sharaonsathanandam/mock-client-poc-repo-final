@@ -1,0 +1,11 @@
+{
+  "file_path": "/var/folders/tk/s40tg_j52hv8795602t4m7h80000gn/T/tmpyy6s7xe3/nonprod/mock-data-platform-dev/gcs/iam.tf",
+  "action": "CREATE_NEW_TOSET_RESOURCE",
+  "resource_type": "google_storage_bucket_iam_member",
+  "resource_name": "storage_objectcreator_mc_ops_archive_dev",
+  "attributes": {
+    "role": "roles/storage.objectCreator",
+    "bucket": "mc-ops-archive-dev"
+  },
+  "initial_member": "user:john.does@company.com"
+}

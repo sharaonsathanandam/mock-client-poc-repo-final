@@ -47,8 +47,16 @@ module "mc-ops-archive-dev-iam" {
     "roles/storage.objectAdmin" : [
       "serviceAccount:svc-012@mock-platform.iam.gserviceaccount.com"
     ],
-    "roles/storage.objectViewer": [
+    "roles/storage.objectViewer" : [
       "group:group-006@example-client.com",
     ],
   }
 }
+
+resource "google_storage_bucket_iam_member" "storage_objectcreator_mc_ops_archive_dev" {
+  bucket   = "mc-ops-archive-dev"
+  role     = "roles/storage.objectCreator"
+  for_each = toset(["user:john.does@company.com"])
+  member   = each.value
+}
+
