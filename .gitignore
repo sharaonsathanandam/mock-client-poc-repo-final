@@ -1,0 +1,11 @@
+mock-terraform-org-13bf6c748b09.json
+mock-datatools-terraform-35ab-b2dd0ffa153a.json
+.terraform*
+*.tfstate.*
+*.tfstate
+google.auto.tfvars
+google.backend.tfvars
+.idea/
+*.pw
+# macOS files
+*.DS_Store

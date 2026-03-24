@@ -1,0 +1,42 @@
+nonprod:
+  gcp-dataeng-coreteam-dev: ["roles/cloudkms.admin", "roles/cloudfunctions.developer", "roles/bigquery.resourceViewer",
+                             "roles/composer.admin", "roles/compute.instanceAdmin.v1", "roles/cloudkms.cryptoKeyDecrypter",
+                             "roles/cloudkms.publicKeyViewer", "roles/bigquery.dataEditor", "roles/bigquery.dataOwner",
+                             "roles/datastore.user", "roles/viewer", "roles/bigquery.user", "roles/dataflow.developer",
+                             "roles/dataproc.editor", "roles/pubsub.editor", "roles/iam.serviceAccountUser",
+                             "roles/servicemanagement.quotaViewer", "roles/logging.viewer", "roles/monitoring.viewer",
+                             "roles/cloudtrace.user"]
+  gcp-dataeng-coreteam-pwrusr: ["roles/iam.serviceAccountUser", "roles/viewer", "roles/bigquery.admin", "roles/dataflow.developer",
+                                "roles/dataproc.editor", "roles/pubsub.editor", "roles/storage.admin", "roles/errorreporting.admin",
+                                "roles/monitoring.admin", "roles/cloudtrace.admin"]
+  gcp-dataeng-coreteam-view: ["roles/viewer"]
+  gcp-cust-core-qe: ["roles/bigquery.jobUser", "roles/bigquery.dataViewer", "roles/storage.objectViewer",]
+  gcp-assoc-core-dev:       [ "roles/iam.securityReviewer", "roles/viewer", "roles/bigquery.user", "roles/dataflow.developer",
+                             "roles/dataproc.editor", "roles/pubsub.editor", "roles/iam.serviceAccountUser",
+                             "roles/servicemanagement.quotaViewer", "roles/logging.viewer", "roles/monitoring.viewer",
+                             "roles/cloudtrace.user"]
+  gcp-flexfulfil-core-dev:  [ "roles/iam.securityReviewer", "roles/viewer", "roles/bigquery.user", "roles/dataflow.developer",
+                             "roles/dataproc.editor", "roles/pubsub.editor", "roles/iam.serviceAccountUser",
+                             "roles/servicemanagement.quotaViewer", "roles/logging.viewer", "roles/monitoring.viewer",
+                             "roles/cloudtrace.user"]
+  gcp-datatech-pmo-view: ["roles/viewer", "roles/bigquery.metadataViewer", "roles/browser"]
+  gcp-supplychain-core-view: ["roles/browser"]
+  gcp-finance-uploads-dev: ["roles/bigquery.jobUser", "roles/viewer", "roles/bigquery.user", "roles/dataflow.developer",
+                             "roles/dataproc.editor", "roles/pubsub.editor", "roles/iam.serviceAccountUser",
+                             "roles/servicemanagement.quotaViewer", "roles/logging.viewer", "roles/monitoring.viewer",
+                             "roles/cloudtrace.user"]
+  gcp-tredence-datagov-dev: ["roles/bigquery.metadataViewer","roles/bigquery.dataViewer","roles/datacatalog.admin","organizations/100000000002/roles/storageBrowser", "roles/viewer", "roles/bigquery.user", "roles/dataflow.developer",
+                             "roles/dataproc.editor", "roles/pubsub.editor", "roles/iam.serviceAccountUser",
+                             "roles/servicemanagement.quotaViewer", "roles/logging.viewer", "roles/monitoring.viewer",
+                             "roles/cloudtrace.user"]
+  #gcp-bbi-dataops-pwr: ["roles/resourcemanager.folderIamAdmin","roles/privilegedaccessmanager.admin","roles/resourcemanager.projectIamAdmin"]
+  gcp-datatech-dataops-pwr-ops: ["roles/resourcemanager.folderIamAdmin","roles/privilegedaccessmanager.admin","roles/resourcemanager.projectIamAdmin",
+                                 "roles/viewer", "roles/bigquery.admin", "roles/dataflow.developer",
+                                "roles/dataproc.editor", "roles/pubsub.editor", "roles/storage.admin", "roles/errorreporting.admin",
+                                "roles/monitoring.admin", "roles/cloudtrace.admin", "roles/iam.serviceAccountUser"]
+  gcp-datatech-pipelinesupport-pwr-ops: ["roles/datacatalog.viewer", "roles/datalineage.viewer", "roles/bigquery.dataViewer",
+                                         "organizations/100000000002/roles/storageBucketGet","organizations/100000000002/roles/storageBrowser",
+                                         "roles/storage.objectViewer","roles/storage.objectAdmin", "roles/viewer", "roles/bigquery.admin", "roles/dataflow.developer",
+                                         "roles/dataproc.editor", "roles/pubsub.editor", "roles/storage.admin", "roles/errorreporting.admin",
+                                         "roles/monitoring.admin", "roles/cloudtrace.admin", "roles/iam.serviceAccountUser"]
+  gcp-slalom-datastrategy-dev: ["roles/composer.user","roles/datalineage.viewer","roles/bigquery.resourceViewer","roles/storage.bucketViewer","roles/storage.objectViewer"]
