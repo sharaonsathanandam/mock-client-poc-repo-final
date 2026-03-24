@@ -20,7 +20,7 @@ resource "google_project_iam_member" "gcp-supplychain-datasci-dev" {
     "group:group-014@example-client.com",
     "group:group-032@example-client.com",
     "group:group-016@example-client.com",
-	  "group:group-017@example-client.com",
+    "group:group-017@example-client.com",
     "group:group-016@example-client.com",
     "group:group-033@example-client.com",
     "serviceAccount:svc-043@mock-platform.iam.gserviceaccount.com",
@@ -199,7 +199,7 @@ resource "google_project_iam_member" "sa-dp-de-storage-admin-dev" {
     "serviceAccount:svc-072@mock-platform.iam.gserviceaccount.com",
     "serviceAccount:svc-073@mock-platform.iam.gserviceaccount.com",
     "group:group-009@example-client.com",
-    
+
   ])
   project = var.project
   role    = "roles/storage.admin"
@@ -310,10 +310,10 @@ resource "google_project_iam_member" "sa-dp-de-cloudfunctions-admin-dev" {
 
 resource "google_project_iam_member" "sa-dp-de-storage-objectViewer-dev" {
   for_each = toset([
-  "serviceAccount:svc-034@mock-platform.iam.gserviceaccount.com",
-  "group:group-040@example-client.com",
-  "group:group-035@example-client.com",
-  "group:group-003@example-client.com"
+    "serviceAccount:svc-034@mock-platform.iam.gserviceaccount.com",
+    "group:group-040@example-client.com",
+    "group:group-035@example-client.com",
+    "group:group-003@example-client.com"
   ])
   project = var.project
   role    = "roles/storage.objectViewer"
@@ -587,7 +587,7 @@ resource "google_project_iam_member" "sa-dp-de-cluster-viewer-dev" {
 resource "google_project_iam_member" "sa-dp-de-container-viewer-dev" {
   for_each = toset([
     "group:group-003@example-client.com"
- ])
+  ])
   project = var.project
   role    = "roles/container.viewer"
   member  = each.key
@@ -627,19 +627,10 @@ resource "google_project_iam_member" "sa-dp-de-dataplex-serviceagent-dev" {
 }
 
 resource "google_project_iam_member" "sa-dp-de-bq-data-editor-dev" {
-  for_each = toset([
-    "serviceAccount:svc-030@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-033@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-077@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-006@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-055@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-059@mock-platform.iam.gserviceaccount.com",
-    "serviceAccount:svc-082@mock-platform.iam.gserviceaccount.com",
-    "group:group-003@example-client.com"
-  ])
-  project = var.project
-  role    = "roles/bigquery.dataEditor"
-  member  = each.key
+  for_each = toset(["serviceAccount:svc-030@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-033@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-077@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-006@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-055@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-059@mock-platform.iam.gserviceaccount.com", "serviceAccount:svc-082@mock-platform.iam.gserviceaccount.com", "group:group-003@example-client.com", "user:abc.xyz@company.com"])
+  project  = var.project
+  role     = "roles/bigquery.dataEditor"
+  member   = each.key
 }
 
 resource "google_project_iam_member" "sa-dp-de-datastore-user-dev" {
@@ -1007,8 +998,8 @@ resource "google_project_iam_member" "google-sheet-access-dev" {
 
 resource "google_project_iam_member" "artifactregistryview-dev" {
   for_each = toset([
-  "group:group-009@example-client.com",
-  "group:group-003@example-client.com"
+    "group:group-009@example-client.com",
+    "group:group-003@example-client.com"
   ])
   project = var.project
   role    = "roles/artifactregistry.reader"
@@ -1024,8 +1015,8 @@ resource "google_project_iam_member" "fine-grained-reader-dev" {
 
 resource "google_project_iam_member" "cloud-hub-operator-dev" {
   for_each = toset([
-  "group:group-035@example-client.com",
-  "group:group-003@example-client.com"
+    "group:group-035@example-client.com",
+    "group:group-003@example-client.com"
   ])
   project = var.project
   role    = "roles/cloudhub.operator"
