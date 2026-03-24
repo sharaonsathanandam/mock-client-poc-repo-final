@@ -8,7 +8,7 @@ variable "default_access" {
   type        = any
 
   # At least one owner access is required.
-  default = [ {
+  default = [{
     special_group = "projectOwners"
     role          = "OWNER"
     },
@@ -19,7 +19,7 @@ variable "default_access" {
     {
       special_group = "projectWriters"
       role          = "WRITER"
-  } ]
+  }]
 }
 
 variable "deletion_protection" {

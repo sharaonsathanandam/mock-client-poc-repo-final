@@ -251,8 +251,8 @@ module "svc-account-test-data-eng" {
 module "svc-account-data-fusion-dev" {
   source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
 
-  name             = "mc-dp-ops-datafusion-dev"
-  project_id       = var.project
+  name       = "mc-dp-ops-datafusion-dev"
+  project_id = var.project
   additional_roles = [
     "roles/bigquery.dataViewer",
     "roles/bigquery.jobUser",
@@ -457,8 +457,8 @@ module "svc-mc-dp-ops-dataplex-dev" {
   additional_roles = ["roles/bigquery.user",
     "roles/dataplex.developer",
     "roles/dataplex.metadataReader",
-    "roles/metastore.metadataViewer", 
-    "roles/dataproc.worker", 
+    "roles/metastore.metadataViewer",
+    "roles/dataproc.worker",
     "roles/serviceusage.serviceUsageConsumer",
     "roles/bigquery.dataEditor",
     "roles/compute.networkUser",
@@ -504,7 +504,7 @@ module "mc-dp-ops-loyalty-mysql-dev" {
   project_id = var.project
   additional_roles = [
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-loyalty-mysql-dev-key" {
@@ -522,11 +522,11 @@ module "mc-dp-ops-dfcde-dev" {
   name       = "mc-dp-ops-dfcde-dev"
   project_id = var.project
   additional_roles = [
-      "roles/storage.objectAdmin",
-      "roles/dataflow.admin",
-      "roles/bigquery.admin",
-      "roles/pubsub.editor",
-      "roles/dataflow.worker",
+    "roles/storage.objectAdmin",
+    "roles/dataflow.admin",
+    "roles/bigquery.admin",
+    "roles/pubsub.editor",
+    "roles/dataflow.worker",
   ]
 }
 
@@ -543,8 +543,8 @@ module "mc-dp-ops-custcsr-db-dev" {
   name       = "mc-dp-ops-custcsr-db-dev"
   project_id = var.project
   additional_roles = [
-    
-    ]
+
+  ]
 }
 
 module "mc-dp-ops-composer-sa-dev-key" {
@@ -566,7 +566,7 @@ module "mc-dp-ops-examples-cf-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-mock2neustar-dev" {
@@ -579,7 +579,7 @@ module "mc-dp-ops-mock2neustar-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-mockloy-dev" {
@@ -592,7 +592,7 @@ module "mc-dp-ops-mockloy-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cicd-demo-dev" {
@@ -605,7 +605,7 @@ module "mc-dp-ops-cicd-demo-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cicd-dm-islndpprg-dev" {
@@ -618,7 +618,7 @@ module "mc-dp-ops-cicd-dm-islndpprg-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cmpr-trg-mtng-ups-dev" {
@@ -631,7 +631,7 @@ module "mc-dp-ops-cmpr-trg-mtng-ups-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cmpr-trg-voc-dev" {
@@ -644,7 +644,7 @@ module "mc-dp-ops-cmpr-trg-voc-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-prcl-dag-trg-dev" {
@@ -657,7 +657,7 @@ module "mc-dp-ops-prcl-dag-trg-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-dag-runs-clltr-dev" {
@@ -670,7 +670,7 @@ module "mc-dp-ops-dag-runs-clltr-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-test-cmpr-trg-dev" {
@@ -683,7 +683,7 @@ module "mc-dp-ops-test-cmpr-trg-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-test-nishanth-dev" {
@@ -696,7 +696,7 @@ module "mc-dp-ops-test-nishanth-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-test-trg-dag-dev" {
@@ -709,7 +709,7 @@ module "mc-dp-ops-test-trg-dag-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cicd-dm-chthtrl-dev" {
@@ -722,7 +722,7 @@ module "mc-dp-ops-cicd-dm-chthtrl-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-mddf-dev" {
@@ -735,7 +735,7 @@ module "mc-dp-ops-mddf-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cf-pb-mtd-cllr-dev" {
@@ -748,7 +748,7 @@ module "mc-dp-ops-cf-pb-mtd-cllr-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-opex-lbr-planning-dev" {
@@ -761,7 +761,7 @@ module "mc-dp-ops-opex-lbr-planning-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-opex2mock-dg-trg-dev" {
@@ -774,7 +774,7 @@ module "mc-dp-ops-opex2mock-dg-trg-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-arch-cp-to-trt-dev" {
@@ -787,7 +787,7 @@ module "mc-dp-ops-arch-cp-to-trt-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cmpr-trg-dev" {
@@ -800,7 +800,7 @@ module "mc-dp-ops-cmpr-trg-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cmpr-trg-airflow2-dev" {
@@ -813,7 +813,7 @@ module "mc-dp-ops-cmpr-trg-airflow2-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cmpr-trg-cnst-ups-dev" {
@@ -826,7 +826,7 @@ module "mc-dp-ops-cmpr-trg-cnst-ups-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cmpr-trg-rdt-dgs-dev" {
@@ -839,7 +839,7 @@ module "mc-dp-ops-cmpr-trg-rdt-dgs-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cmpr-trg-flsn-dgs-dev" {
@@ -852,7 +852,7 @@ module "mc-dp-ops-cmpr-trg-flsn-dgs-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cmpr-trg-inbd-dgs-dev" {
@@ -865,7 +865,7 @@ module "mc-dp-ops-cmpr-trg-inbd-dgs-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "mc-dp-ops-cmpr-trg-strfnc-dev" {
@@ -878,7 +878,7 @@ module "mc-dp-ops-cmpr-trg-strfnc-dev" {
     "roles/datastore.user",
     "roles/storage.objectAdmin",
     "roles/bigquery.user",
-    ]
+  ]
 }
 
 module "cf-sa-opex-dev" {
@@ -889,7 +889,7 @@ module "cf-sa-opex-dev" {
   additional_roles = [
     "roles/composer.user",
     "roles/datastore.user",
-    ]
+  ]
 }
 
 module "cf-sa-airt-dev" {
@@ -900,7 +900,7 @@ module "cf-sa-airt-dev" {
   additional_roles = [
     "roles/composer.user",
     "roles/datastore.user",
-    ]
+  ]
 }
 
 module "sa-mc-dp-ops-cde2pref-dev" {
@@ -909,7 +909,7 @@ module "sa-mc-dp-ops-cde2pref-dev" {
   name       = "mc-dp-ops-cde2pref-dev"
   project_id = var.project
   additional_roles = [
-    ]
+  ]
 }
 
 module "sa-mc-dp-ops-cde2pref-dev-key" {
@@ -922,15 +922,15 @@ module "sa-mc-dp-ops-cde2pref-dev-key" {
 }
 
 module "mc-dp-ops-riskprofile-dev" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
+  source     = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
   name       = "mc-dp-ops-riskprofile-dev"
   project_id = var.project
   additional_roles = [
-    ]
+  ]
 }
 
 module "sa-mc-dp-ops-riskprofile-dev-key" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
+  source                = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
   name                  = module.mc-dp-ops-riskprofile-dev.service_account.account_id
   service_account_email = module.mc-dp-ops-riskprofile-dev.service_account.email
   project_id            = var.project
@@ -938,14 +938,14 @@ module "sa-mc-dp-ops-riskprofile-dev-key" {
 }
 
 module "mc-dp-ops-dbtcore-dev" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
-  name       = "mc-dp-ops-dbtcore-dev"
-  project_id = var.project
+  source           = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
+  name             = "mc-dp-ops-dbtcore-dev"
+  project_id       = var.project
   additional_roles = ["roles/bigquery.admin"]
 }
 
 module "sa-mc-dp-ops-dbtcore-dev-key" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
+  source                = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
   name                  = module.mc-dp-ops-dbtcore-dev.service_account.account_id
   service_account_email = module.mc-dp-ops-dbtcore-dev.service_account.email
   project_id            = var.project
@@ -953,15 +953,15 @@ module "sa-mc-dp-ops-dbtcore-dev-key" {
 }
 
 module "mc-dp-ops-bqinfo-dev" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
+  source     = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
   name       = "mc-dp-ops-bqinfo-dev"
   project_id = var.project
   additional_roles = [
-    ]
+  ]
 }
 
 module "sa-mc-dp-ops-bqinfo-dev-key" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
+  source                = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
   name                  = module.mc-dp-ops-bqinfo-dev.service_account.account_id
   service_account_email = module.mc-dp-ops-bqinfo-dev.service_account.email
   project_id            = var.project
@@ -969,15 +969,15 @@ module "sa-mc-dp-ops-bqinfo-dev-key" {
 }
 
 module "mc-dp-ops-loyalty-pubsub-dev" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
+  source     = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
   name       = "mc-dp-ops-loyalty-pubsub-dev"
   project_id = var.project
   additional_roles = [
-    ]
+  ]
 }
 
 module "sa-mc-dp-ops-loyalty-pubsub-dev-key" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
+  source                = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
   name                  = module.mc-dp-ops-loyalty-pubsub-dev.service_account.account_id
   service_account_email = module.mc-dp-ops-loyalty-pubsub-dev.service_account.email
   project_id            = var.project
@@ -985,7 +985,7 @@ module "sa-mc-dp-ops-loyalty-pubsub-dev-key" {
 }
 
 module "mc-dp-ops-custgnm-df-dev" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
+  source     = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
   name       = "mc-dp-ops-custgnm-df-dev"
   project_id = var.project
   additional_roles = [
@@ -993,7 +993,7 @@ module "mc-dp-ops-custgnm-df-dev" {
 }
 
 module "sa-mc-dp-ops-custgnm-df-dev-key" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
+  source                = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
   name                  = module.mc-dp-ops-custgnm-df-dev.service_account.account_id
   service_account_email = module.mc-dp-ops-custgnm-df-dev.service_account.email
   project_id            = var.project
@@ -1001,15 +1001,15 @@ module "sa-mc-dp-ops-custgnm-df-dev-key" {
 }
 
 module "mc-dp-ops-custgnm-cmpsr-dev" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
+  source     = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
   name       = "mc-dp-ops-custgnm-cmpsr-dev"
   project_id = var.project
   additional_roles = [
-    ]
+  ]
 }
 
 module "sa-mc-dp-ops-custgnm-cmpsr-dev-key" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
+  source                = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account-key?ref=service-account-key/0.4"
   name                  = module.mc-dp-ops-custgnm-cmpsr-dev.service_account.account_id
   service_account_email = module.mc-dp-ops-custgnm-cmpsr-dev.service_account.email
   project_id            = var.project
@@ -1036,7 +1036,7 @@ module "ctrlmgcp-dev-key" {
 }
 
 module "cf-locatr-dev" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
+  source     = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
   name       = "cf-locatr-dev"
   project_id = var.project
   additional_roles = [
@@ -1046,7 +1046,7 @@ module "cf-locatr-dev" {
 }
 
 module "cf-radar-dev" {
-  source = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
+  source     = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//service-account?ref=service-account/0.1"
   name       = "cf-radar-dev"
   project_id = var.project
   additional_roles = [

@@ -1,9 +1,9 @@
 resource "google_composer_environment" "mc-dp-ops-cmpsr-dev-blue" {
   provider = google-beta
-  project = var.project
-  name    = "mc-dp-ops-cmpsr-dev-blue"
-  region  = "us-east4"
-  labels  = {}
+  project  = var.project
+  name     = "mc-dp-ops-cmpsr-dev-blue"
+  region   = "us-east4"
+  labels   = {}
   config {
     node_count = 3
     node_config {
@@ -24,11 +24,11 @@ resource "google_composer_environment" "mc-dp-ops-cmpsr-dev-blue" {
     }
     maintenance_window {
       start_time = "2022-02-01T21:00:00Z"
-      end_time = "2022-02-02T01:00:00Z"
+      end_time   = "2022-02-02T01:00:00Z"
       recurrence = "FREQ=WEEKLY;BYDAY=TH,FR,SA"
     }
     software_config {
-     pypi_packages = {
+      pypi_packages = {
         "google-cloud-dataplex" : "==0.2.0",
         "google-cloud-datastore" : "==2.1.0",
         "jaydebeapi" : "==1.2.3",

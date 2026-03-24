@@ -1,7 +1,7 @@
 terraform {
   backend "gcs" {
-    bucket      = "mock-dataeng-tfstate-2e54"
-    prefix      = "terraform/dataeng/nonprod"
+    bucket = "mock-dataeng-tfstate-2e54"
+    prefix = "terraform/dataeng/nonprod"
   }
 }
 

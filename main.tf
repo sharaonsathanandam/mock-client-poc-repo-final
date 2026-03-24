@@ -400,5 +400,5 @@ module "mock-data-processing-test" {
     "monitoring.googleapis.com",
     "serviceusage.googleapis.com",
     "cloudresourcemanager.googleapis.com",
-   ]
+  ]
 }

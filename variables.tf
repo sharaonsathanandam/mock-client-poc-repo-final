@@ -25,12 +25,12 @@ variable "billing_account" {
 }
 
 variable "data-eng-dev-project-id" {
-  type	  = string
+  type    = string
   default = "mock-data-platform-dev"
 }
 
 variable "data-eng-test-project-id" {
-  type	  = string
+  type    = string
   default = "mock-data-platform-test"
 }
 

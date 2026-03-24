@@ -47,7 +47,7 @@ module "mc-ops-archive-dev-iam" {
     "roles/storage.objectAdmin" : [
       "serviceAccount:svc-012@mock-platform.iam.gserviceaccount.com"
     ],
-    "roles/storage.objectViewer": [
+    "roles/storage.objectViewer" : [
       "group:group-006@example-client.com",
     ],
   }

@@ -5,8 +5,8 @@ resource "google_folder_iam_member" "sa-bq-user-prod" {
     "serviceAccount:svc-004@mock-platform.iam.gserviceaccount.com"
   ])
   folder = var.folder_id
-  role    = "roles/bigquery.user"
-  member  = each.key
+  role   = "roles/bigquery.user"
+  member = each.key
 }
 
 resource "google_folder_iam_member" "sa-bq-viewer-prod" {
@@ -16,8 +16,8 @@ resource "google_folder_iam_member" "sa-bq-viewer-prod" {
     "serviceAccount:svc-004@mock-platform.iam.gserviceaccount.com"
   ])
   folder = var.folder_id
-  role    = "roles/bigquery.dataViewer"
-  member  = each.key
+  role   = "roles/bigquery.dataViewer"
+  member = each.key
 }
 
 resource "google_folder_iam_member" "sa-storage-admin-nonprod" {
@@ -25,6 +25,6 @@ resource "google_folder_iam_member" "sa-storage-admin-nonprod" {
     "group:group-003@example-client.com",
   ])
   folder = var.folder_id
-  role    = "roles/storage.admin"
-  member  = each.key
+  role   = "roles/storage.admin"
+  member = each.key
 }
