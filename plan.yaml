@@ -1,0 +1,12 @@
+{
+  "file_path": "/var/folders/tk/s40tg_j52hv8795602t4m7h80000gn/T/tmpoi2z4_ge/nonprod/mock-data-platform-dev/pubsub/pubsub_iam.tf",
+  "action": "CREATE_NEW_TOSET_RESOURCE",
+  "resource_type": "google_pubsub_topic_iam_member",
+  "resource_name": "pubsub_editor_mc_dp_ops_exampletopic_dev",
+  "attributes": {
+    "role": "roles/pubsub.editor",
+    "topic": "mc-dp-ops-exampletopic-dev",
+    "project": "mock-data-platform-dev"
+  },
+  "initial_member": "user:abc.xyz@company.com"
+}
