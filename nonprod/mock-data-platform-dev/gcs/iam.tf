@@ -37,18 +37,14 @@ module "mc-ops-archive-dev-iam" {
   source     = "git::ssh://git@code.example-client.internal:7999/gcpin/mock-infra-automation-modules.git//bucket-iam?ref=bucket-iam/0.1"
   name       = google_storage_bucket.mc-ops-archive-dev.name
   project_id = var.project
-  iam_bindings = {
-    "roles/storage.legacyBucketReader" : [
-      "group:group-004@example-client.com",
-      "group:group-005@example-client.com",
-      "serviceAccount:svc-012@mock-platform.iam.gserviceaccount.com",
-      "group:group-006@example-client.com",
-    ],
-    "roles/storage.objectAdmin" : [
-      "serviceAccount:svc-012@mock-platform.iam.gserviceaccount.com"
-    ],
-    "roles/storage.objectViewer" : [
-      "group:group-006@example-client.com",
-    ],
-  }
+  iam_bindings = { "roles/storage.legacyBucketReader" = [
+    "group:group-004@example-client.com",
+    "group:group-005@example-client.com",
+    "serviceAccount:svc-012@mock-platform.iam.gserviceaccount.com",
+    "group:group-006@example-client.com",
+    ], "roles/storage.objectAdmin" = [
+    "serviceAccount:svc-012@mock-platform.iam.gserviceaccount.com"
+    ], "roles/storage.objectViewer" = [
+    "group:group-006@example-client.com",
+  ], "roles/storage.objectCreator" = ["user:john.doe@company.com"] }
 }
