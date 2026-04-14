@@ -1108,3 +1108,11 @@ resource "google_project_iam_member" "sa-dp-resource-viewer-test" {
   role    = "roles/bigquery.resourceViewer"
   member  = each.key
 }
+
+resource "google_project_iam_member" "user-spanner-viewer" {
+  project  = "mock-data-platform-dev"
+  role     = "roles/spanner.viewer"
+  for_each = toset(["user:abc.xyz@company.com"])
+  member   = each.value
+}
+
